@@ -1,0 +1,84 @@
+What I believe 
+
+
+
+What I do
+
+
+
+What has influnce me the most?
+
+
+
+**Projects **
+
+
+
+marriage guide project -- answers all the questions ppl have
+
+has to be consistent going
+
+
+
+
+**A few of the people I admire**
+
+Education (learning to draw ANYTHING in a week, learning to play tennis in 20 hours)
+
+that make** learning** more effective & more enjoyable --
+
+[Dragonbox](https://www.youtube.com/watch?v=_LwSLDAStts) [*](https://www.youtube.com/results?search_sort=video_view_count&search_query=Jean-Baptiste+Huynh&filters=long%2C+year&lclk=year)
+
+
+
+
+https://www.youtube.com/watch?v=KtmR-RPBigs
+
+
+
+I’m looking to connect with people that have similar interests as me.
+
+
+
+
+The End
+
+~~
+
+**Want more?**
+
+https://www.ted.com/topics
+
+http://www.openculture.com/
+
+
+
+
+
+**Article Ideas I like to work on**
+
+Like Pie: Dividing the World Up -- more like apple or pizza pie?
+
+Us like AI
+
+
+
+
+
+
+
+**Trivia**
+
+
+my last name tells me that --
+
+at least one of my parents, has a
+
+30% chance of being from Hong Kong
+
+20% chance of being from Great Britain
+
+10% chance of being from Malaysia
+
+10% chance from Canada
+
