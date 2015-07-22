@@ -10,6 +10,11 @@ What has influnce me the most?
 
 
 
+historical tech so good
+we're not doing enough
+https://www.foreignaffairs.com/articles/2015-06-16/same-it-ever-was?
+
+
 **Projects **
 
 
