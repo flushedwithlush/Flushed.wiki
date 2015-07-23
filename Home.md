@@ -22,7 +22,7 @@ everythign about me + projects
  + stanfoizeardzation of comm
 	+ 4-5 team thing http://marginalrevolution.com/marginalrevolution/2015/05/do-people-underestimate-how-much-they-will-enjoy-doing-things-alone.html
 
-**Projects **
+**What Projects Do You Do**
 
 
 
@@ -31,6 +31,12 @@ marriage guide project -- answers all the questions ppl have
 has to be consistent going
 
 
+
+
+**0 to 5000 -- Please send me**
+* Anything **positive, sweet and kind** out there on the globe
+
+Any innovations that make life **easier**
 
 
 **A few of the people I admire**
@@ -49,6 +55,12 @@ https://www.youtube.com/watch?v=KtmR-RPBigs
 
 
 I’m looking to connect with people that have similar interests as me.
+
+
+**Question set**
+why do this?
+
+inspired by?
 
 
 
