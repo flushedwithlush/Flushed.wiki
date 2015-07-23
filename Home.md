@@ -15,6 +15,13 @@ we're not doing enough
 https://www.foreignaffairs.com/articles/2015-06-16/same-it-ever-was?
 
 
+
+3
+
+everythign about me + projects
+ + stanfoizeardzation of comm
+	+ 4-5 team thing http://marginalrevolution.com/marginalrevolution/2015/05/do-people-underestimate-how-much-they-will-enjoy-doing-things-alone.html
+
 **Projects **
 
 
