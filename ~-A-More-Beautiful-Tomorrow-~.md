@@ -16,8 +16,6 @@ what do you most disagree with?
 
 **3 specific examples**
 
-how image recogination http://www.theverge.com/2015/6/4/8729943/laughing-and-crying-my-way-through-the-new-google-photos
-
 elecric cars http://blog.geoffralston.com/the-electric-car
 
 
@@ -127,9 +125,11 @@ risktaking
 **how** you will do all the beautiful things you will do.
 
 
-What's your **most fulling things you've experienced**
+### What's the **most fulling things you've experienced?**
 
 Nothing thus far.
+
+
 
 What do you remember?
 
