@@ -1,3 +1,6 @@
+
+
+
 What I believe 
 
 
@@ -65,6 +68,8 @@ inspired by?
 
 
 
+"And there's no more I needn't or could say, that would be of any worth even a puff above. My highest mission is to make a beautiful tomorrow -- and to bring the Celestial Kingdom to earth. And it is the only thing that should ever be on my mind." ~Re
+
 The End
 
 ~~
@@ -105,4 +110,3 @@ at least one of my parents, has a
 10% chance of being from Malaysia
 
 10% chance from Canada
-
