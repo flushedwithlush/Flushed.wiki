@@ -63,6 +63,15 @@ has to be consistent going
 Any innovations that make life **easier**
 
 
+**What do you enjoy?**
+I don't know.
+
+I don't know how to answer this.
+I don't think ppl need to enjoy what they do. 
+
+There are many things that needs to be done that aren't enjoyable.
+
+
 **A few of the people I admire**
 
 Education (learning to draw ANYTHING in a week, learning to play tennis in 20 hours)
