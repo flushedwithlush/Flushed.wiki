@@ -114,7 +114,11 @@ Us like AI
 
 
 
-
+**Languages I may learn (though have very little motivation)**
+*Swedish
+*Swiss German
+*Austrian-German
+*Japanese
 
 
 **Trivia**
