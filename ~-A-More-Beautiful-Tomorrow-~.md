@@ -9,7 +9,9 @@ what things are unclear?
 what do you most disagree with?
 
 
-### WTF!! =) this is =) = Resume + FB profile + dating profile + CV + Linkin Profile + Personal Dairy + Scribbles of a 3 yr old
+### WTF!! this is? =) 
+
+= Resume + FB profile + dating profile + CV + Linkin Profile + Personal Dairy + Scribbles of a 3 yr old
 
 
 **2 things i want most in life**
