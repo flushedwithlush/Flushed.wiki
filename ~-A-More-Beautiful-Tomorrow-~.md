@@ -201,18 +201,3 @@ The Value of A High Play Ethic
 *Austrian-German
 *Japanese
 
-
-**Trivia**
-
-
-my last name tells me that --
-
-at least one of my parents, has a
-
-30% chance of being from Hong Kong
-
-20% chance of being from Great Britain
-
-10% chance of being from Malaysia
-
-10% chance from Canada
