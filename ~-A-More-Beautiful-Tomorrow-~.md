@@ -16,13 +16,19 @@ what do you most disagree with?
 
 **2 things i want most in life**
 
-
+making things better
 
 **3 specific examples**
 
 elecric cars http://blog.geoffralston.com/the-electric-car
 
 
+
+
+making a hacker home
+making a hackerspace
+
+a nw of ppl that would actually be clean as roomies
 
 
 
@@ -68,6 +74,7 @@ has to be consistent going
 * Anything **positive, sweet and kind** out there on the globe
 
 Any innovations that make life **easier**
+
 
 
 ### ## ### ## # **What do you enjoy?**
@@ -124,6 +131,11 @@ The End
 *keep on **learning**
 
 
+**What's a person?**
+
+A person is someone with high desires. Without high desires, a person is basically dead, they aren't living.
+
+
 **Who's your favourite celeb?**
 
 Natalie Hershlag, or commonly known as 
@@ -153,6 +165,12 @@ I remember that have a positive effect on my life. I remember the good memories.
 **Things I'm Looking For**
 
 
+
+
+
+yearly
+
+http://charliegleason.com/articles/2014-in-retrospect
 
 
 **Want more?**
