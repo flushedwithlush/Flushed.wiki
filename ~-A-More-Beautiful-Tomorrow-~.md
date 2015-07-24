@@ -102,18 +102,42 @@ inspired by?
 
 
 
+**What's your name?**
+
+~Re =)
 
 
 "And there's no more I needn't or could say, that would be of any worth even a puff above. My highest mission is to make a beautiful tomorrow -- and to bring the Celestial Kingdom to earth. And it is the only thing that should ever be on my mind." ~Re
 
 The End
 
+
+
+**Who's your favourite celeb?**
+
+Natalie Hershlag, or commonly known as 
+
+[![Natalie Portman](http://img.youtube.com/watch?v=jDaZu_KEMCY/0.jpg)](https://www.youtube.com/watch?v=jDaZu_KEMCY)
+
+why of achievement
+risktaking
+
+**how** you will do all the beautiful things you will do.
+
+
+What's your **most fulling things you've experienced**
+
+Nothing thus far.
+
+What do you remember?
+
+What I remember most is the good people, the good experiences. 
+
+
 ~~
 **Things I'm Looking For**
 
 
-
-**Who's your favourite celeb?**
 
 
 **Want more?**
@@ -157,7 +181,3 @@ at least one of my parents, has a
 
 10% chance from Canada
 
-
-**What's your name?**
-
-~Re =)
