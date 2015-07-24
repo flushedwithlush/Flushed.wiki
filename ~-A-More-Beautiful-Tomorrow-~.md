@@ -133,6 +133,8 @@ What do you remember?
 
 What I remember most is the good people, the good experiences. 
 
+I remember that have a positive effect on my life. I remember the good memories. Nothing else matter.
+
 
 ~~
 **Things I'm Looking For**
