@@ -2,11 +2,13 @@
 
 **feedback**
 
- my only goal is **clarity**
+I'm weeks backlogged. Well, really I'm months backlogged. Well, to be honest, I'm over a year backlogged.
 
-  what things are unclear?
+y only goal is **clarity**
 
-what do you most disagree with?
+*what things are unclear?
+*what do you most disagree with?
+
 
 
 ### WTF!! this is? =) 
