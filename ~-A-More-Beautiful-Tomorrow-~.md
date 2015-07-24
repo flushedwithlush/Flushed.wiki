@@ -2,9 +2,9 @@
 
 **feedback**
 
-my only goal is **clarity**
+ my only goal is **clarity**
 
-what things are unclear?
+  what things are unclear?
 
 what do you most disagree with?
 
@@ -54,6 +54,8 @@ https://www.foreignaffairs.com/articles/2015-06-16/same-it-ever-was?
 
 
 3
+
+**things I like doing**
 
 everythign about me + projects
  + stanfoizeardzation of comm
@@ -154,11 +156,13 @@ Nothing thus far.
 
 
 
-What do you remember?
+**What do you remember?**
 
 What I remember most is the good people, the good experiences. 
 
 I remember that have a positive effect on my life. I remember the good memories. Nothing else matter.
+
+**#1 lesson I learned in this year?**
 
 
 ~~
