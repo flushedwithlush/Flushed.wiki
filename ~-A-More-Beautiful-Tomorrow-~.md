@@ -9,6 +9,8 @@ what things are unclear?
 what do you most disagree with?
 
 
+### WTF!! =) this is =) = Resume + FB profile + dating profile + CV + Linkin Profile + Personal Dairy + Scribbles of a 3 yr old
+
 
 **2 things i want most in life**
 
@@ -112,6 +114,13 @@ inspired by?
 The End
 
 
+**3-6 months top priorities**
+*enhance career-focused talents
+*map-target industries/companies
+
+**permanent goals**
+*keep on **learning**
+
 
 **Who's your favourite celeb?**
 
@@ -154,11 +163,14 @@ http://www.openculture.com/
 
 
 
-**Article Ideas I like to work on**
+### **Article Ideas I like to work on**
 
 Like Pie: Dividing the World Up -- more like apple or pizza pie?
 
 Us like AI
+
+The Value of A High Work Ethic
+
 
 
 
