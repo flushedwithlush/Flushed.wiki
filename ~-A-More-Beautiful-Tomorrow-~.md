@@ -16,6 +16,8 @@ what do you most disagree with?
 
 **3 specific examples**
 
+how image recogination http://www.theverge.com/2015/6/4/8729943/laughing-and-crying-my-way-through-the-new-google-photos
+
 elecric cars http://blog.geoffralston.com/the-electric-car
 
 
@@ -182,4 +184,3 @@ at least one of my parents, has a
 10% chance of being from Malaysia
 
 10% chance from Canada
-
