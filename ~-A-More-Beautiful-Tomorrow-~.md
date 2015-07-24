@@ -1,9 +1,12 @@
 
 
 **feedback**
+
 my only goal is **clarity**
 
 what things are unclear?
+
+what do you most disagree with?
 
 
 
@@ -98,12 +101,19 @@ inspired by?
 
 
 
+
+
+
 "And there's no more I needn't or could say, that would be of any worth even a puff above. My highest mission is to make a beautiful tomorrow -- and to bring the Celestial Kingdom to earth. And it is the only thing that should ever be on my mind." ~Re
 
 The End
 
 ~~
 **Things I'm Looking For**
+
+
+
+**Who's your favourite celeb?**
 
 
 **Want more?**
