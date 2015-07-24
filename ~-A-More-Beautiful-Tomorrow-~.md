@@ -1,5 +1,10 @@
 
 
+**feedback**
+
+
+
+**3 specific examples**
 
 What I believe 
 
@@ -17,6 +22,9 @@ historical tech so good
 we're not doing enough
 https://www.foreignaffairs.com/articles/2015-06-16/same-it-ever-was?
 
+
+
+**answer my own question set**
 
 
 3
