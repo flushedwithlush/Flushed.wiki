@@ -1,6 +1,9 @@
 
 
 **feedback**
+my only goal is **clarity**
+
+what things are unclear?
 
 
 
