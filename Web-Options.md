@@ -10,6 +10,5 @@ You pick based on the **ratio of ease to features** (ease : features) that you n
 
 
 has no colour '14  
-  http://stackoverflow.com/questions/11509830/how-to-add-color-to-githubs-readme-md-file
-
+http://stackoverflow.com/questions/11509830/how-to-add-color-to-githubs-readme-md-file  
 http://stackoverflow.com/questions/23904274/is-there-a-way-to-get-colored-text-in-github-flavored-markdown
