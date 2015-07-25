@@ -1,4 +1,4 @@
-Hey, way past due time, just go to -- https://github.com/flushedwithlush/Flushed/wiki -- (best on your laptop), and see if you could help me out a bit
+Hey, just looking to check on the clarity from a variety of peoples -- https://github.com/flushedwithlush/Flushed/wiki -- (best on laptop).
 
 ## WTF!! this is? =) 
 
