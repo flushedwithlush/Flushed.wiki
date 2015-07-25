@@ -12,7 +12,7 @@ I'm weeks backlogged. Well really, months. Well, to be honest, I'm over a year b
 
 ### **If there was a single thing you want me to know about you, what would it be?**
 
-I would want you to know who I am, and what I'm about. What defines me as a person, just it defines anyone else, is their goals. For me, my highest mission to make a more beautiful tomorrow -- and to bring the Celestial Kingdom to earth. There is nothing I would live for, or die for, more or less than that.
+I would want you to know who I am, and what I'm about. What defines me as a person, just it defines anyone else, is their goals. For me, my highest mission is **to make a more beautiful tomorrow** -- and to bring the Celestial Kingdom to earth. There is nothing I would live for, or die for, more or less than that.
 
 
 **2 things i want most in life**
