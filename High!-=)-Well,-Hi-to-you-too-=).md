@@ -10,6 +10,11 @@ I'm weeks backlogged. Well really, months. Well, to be honest, I'm over a year b
 
 _What things are fuzzy & unclear?_ My only goal with this site is **clarity** --
 
+### **If there was a single thing you want me to know about you, what would it be?**
+
+I would want you to know who I am, and what I'm about. What defines me as a person, just it defines anyone else, is their goals. For me, my highest mission to make a more beautiful tomorrow -- and to bring the Celestial Kingdom to earth. There is nothing I would live for, or die for, more or less than that.
+
+
 **2 things i want most in life**
 
 making things better
@@ -18,7 +23,13 @@ making things better
 
 elecric cars http://blog.geoffralston.com/the-electric-car
 
+Apple's video shows the array of amazing with your handheld computer.
+https://www.youtube.com/watch?v=PQBTd4xF6tU
 
+Send me more --
+
+
+http://geography.oii.ox.ac.uk/wp-content/uploads/2013/06/InternetPopulation2011_HexCartogram_v7-01.png
 
 
 making a hacker home
@@ -178,6 +189,10 @@ I admire [those that take on the hard problems & innovates where the market & re
 What I remember most is the good people, the good experiences. 
 
 I remember that have a positive effect on my life. I remember the good memories. Nothing else matter.
+
+There are peopple taht help you (and by help, I mean significant help), like your parents, perhaps.
+
+and there are peole taht you help, (and by help, I mean significant help), t
 
 **#1 lesson I learned in this year?**
 
