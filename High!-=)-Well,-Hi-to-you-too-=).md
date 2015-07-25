@@ -4,7 +4,7 @@ Hey, way past due time, just go to -- https://github.com/flushedwithlush/Flushed
 
 I don't understand what this is, but maybe you could help me out a bit. To ppl of the past, it doesn't seem to make a difference, since you won't see them again, and even if you did, what difference would it make? This only seems helpful to new ppl of the future.
 
-I'm weeks backlogged. Well really, months. Well, to be honest, I'm over a year backlogged. Well, I feel 5-7 years past the date. I don't know wtf this is. All I know is that labels matters not, then clearly, I've lacked clarity =)
+I'm weeks backlogged. Well really, months. Well, to be honest, I'm over a year backlogged. Well, I feel 5-7 years past the date. Sometimes, I feel decades away from where I should be. I don't know wtf this is. All I know is that labels matters not, and if you don't think so, then clearly, I've lacked clarity =)
 
 # **Just tell me**
 
