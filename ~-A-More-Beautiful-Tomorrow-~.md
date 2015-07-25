@@ -1,19 +1,18 @@
+High! =) Well, Hi to you too =)
 
+# **Just tell me**
 
-**feedback**
+ *what things are unclear?
 
-I'm weeks backlogged. Well, really I'm months backlogged. Well, to be honest, I'm over a year backlogged.
-
-y only goal is **clarity**
-
-*what things are unclear?
-*what do you most disagree with?
-
+Goal - **clarity** --
 
 
 ### WTF!! this is? =) 
 
 = Resume + FB profile + dating profile + CV + Linkin Profile + Personal Dairy + Scribbles of a 3 yr old
+
+I'm weeks backlogged. Well, really I'm months backlogged. Well, to be honest, I'm over a year backlogged.
+
 
 
 **2 things i want most in life**
@@ -121,8 +120,11 @@ inspired by?
 
 ~Re =)
 
+ And to achieve overambitious goals, you need singular mission & dedication.
 
 "And there's no more I needn't or could say, that would be of any worth even a puff above. My highest mission is to make a beautiful tomorrow -- and to bring the Celestial Kingdom to earth. And it is the only thing that should ever be on my mind." ~Re
+
+**What's your highest mission?**
 
 The End
 
@@ -151,10 +153,28 @@ risktaking
 
 **how** you will do all the beautiful things you will do.
 
+**What do you recommend?**
+
+That everyone take the innovative academy class asap
+
+
+# **relationship**
+
+
+
+
 
 ### What's the **most fulling things you've experienced?**
 
 Nothing thus far.
+
+
+
+
+
+**What else do you admire?**
+
+I admire [those that take on the hard problems & innovates where the market & red tape of society won't.](http://www.gatesnotes.com/About-Bill-Gates/Catalytic-Philanthropy-Innovating-Where-Markets-Wont)
 
 
 
@@ -206,4 +226,3 @@ The Value of A High Play Ethic
 *Swiss German
 *Austrian-German
 *Japanese
-
