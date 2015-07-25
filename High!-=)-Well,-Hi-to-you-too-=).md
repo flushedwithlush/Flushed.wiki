@@ -8,7 +8,7 @@ I'm weeks backlogged. Well really, months. Well, to be honest, I'm over a year b
 
 # **Just tell me**
 
-_What things are fuzzy & unclear?_ My only goal with this site is **clarity** --
+-- _What here, specifically, are fuzzy & unclear?_ My only goal with this site is **clarity** --
 
 ### **If there was a single thing you want me to know about you, what would it be?**
 
