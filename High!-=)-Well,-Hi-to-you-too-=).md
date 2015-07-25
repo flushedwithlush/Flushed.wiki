@@ -4,11 +4,11 @@ Hey, way past due time, just go to -- https://github.com/flushedwithlush/Flushed
 
 I don't understand what this is, but maybe you could help me out a bit. To ppl of the past, it doesn't seem to make a difference, since you won't see them again, and even if you did, what difference would it make? This only seems helpful to new ppl of the future.
 
-I'm weeks backlogged. Well really, months. Well, to be honest, I'm over a year backlogged. I don't know wtf this is. All I know is that labels matters not, then clearly, I've been unclear =)
+I'm weeks backlogged. Well really, months. Well, to be honest, I'm over a year backlogged. I don't know wtf this is. All I know is that labels matters not, then clearly, I've lacked clarity =)
 
 # **Just tell me**
 
-_What things are unclear?_ My only goal with this site is **clarity** --
+_What things are fuzzy & unclear?_ My only goal with this site is **clarity** --
 
 **2 things i want most in life**
 
@@ -215,8 +215,12 @@ The Value of A High Play Ethic
 
 # **Interests**
 
-### **Languages I may learn (though have very little motivation)**
+**Languages I may learn (though have very little motivation)**
+
 *Swedish
+
 *Swiss German
+
 *Austrian-German
+
 *Japanese
