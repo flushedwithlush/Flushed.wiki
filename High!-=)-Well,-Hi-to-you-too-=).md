@@ -12,13 +12,22 @@ I'm weeks backlogged. Well really, months. Well, to be honest, I'm over a year b
 
 ### **If there was a single thing you want me to know about you, what would it be?**
 
-I would want you to know who I am, and what I'm about. What defines me as a person, just it defines anyone else, is their goals. For me, my highest mission is **to make a more beautiful tomorrow** -- and to bring the Celestial Kingdom to earth. There is nothing I would live for, or ceasing to live for, more or less than that.
+I would want you to know who I am, and what I'm about, what defines me as a person, just it defines anyone else, are goals. For me, my highest mission is **to make a more beautiful tomorrow** -- and to bring the Celestial Kingdom to earth. There is nothing I would live for, or ceasing to live for, more or less than that.
 
-**What's one of the most beautiful things?**
+
+### **What do you admire most?**
+
+{Pr<3ject Model X: Curation -- Kids, 4-17, That Have Achieved Amazing Things}
+
+9 year old marathon winning girl --
+11 year old that published scientific paper in reputable journal --
+17 year old that won sailboat competition or something -- 
+
+I admire ppl that give a damn.
+
 
 *
 the beautiful world you live in (here & now)
-
 
 
 Apple's video shows the array of amazing with your handheld computer.
@@ -33,8 +42,7 @@ making things better
 *
 the more beautiful world you desire (bring the future closer)
 
-Video: Hands-free wearable tech enhances our talents
-http://vimeo.com/99915694
+[Video: Hands-free wearable tech enhances our talents](http://vimeo.com/99915694)
 
 **3 specific examples**
 
@@ -120,6 +128,17 @@ Any innovations that make life **easier**
 
 
 
+**Project: Curation -- Creating The Web's First Sweetboard**
+
+**Goal:** We want videos, photos, and any kind of content that express the full sweetness of humanity -- so that the world may adore
+
+Where in the Web, or the world, can you see, read, or hear something, and say: 'Gosh, that was unbelievably sweet ..in a happy way. Makes me wonder what happened to the rest of the world.'
+
+**How Do I Know When See Something That Is Sweet?**
+
+Sweet is that quality of kindness, that kind of kindness that someone does for you, both when they know you, but more so, when they do not. Sweet is kinda fuzzy, if you already know what we mean.
+
+
 ### ## ### ## # **What do you enjoy?**
 I don't know.
 
@@ -192,6 +211,12 @@ why of achievement
 risktaking
 
 **how** you will do all the beautiful things you will do.
+
+**What's one of the most beautiful things?**
+
+Talent. And potential talent.
+
+
 
 **What do you recommend?**
 
