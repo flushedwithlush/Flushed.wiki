@@ -1,4 +1,4 @@
-Hey, just looking to check on the clarity from a variety of peoples -- https://github.com/flushedwithlush/Flushed/wiki -- (best on laptop).
+Hey, just looking to check on the clarity from a variety of peoples -- https://github.com/flushedwithlush/Flushed/wiki -- (best on laptop)
 
 ## WTF!! this is? =) 
 
