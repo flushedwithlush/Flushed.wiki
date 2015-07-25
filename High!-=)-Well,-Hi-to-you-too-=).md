@@ -1,8 +1,6 @@
-High! =) Well, Hi to you too =)
-
 # **Just tell me**
 
- *what things are unclear?
+*what things are unclear?
 
 Goal - **clarity** --
 
