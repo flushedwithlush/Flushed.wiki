@@ -127,6 +127,9 @@ has to be consistent going
 Any innovations that make life **easier**
 
 
+*create a sweet basket
+find things full in sweetness
+create media that’s actually good
 
 **Project: Curation -- Creating The Web's First Sweetboard**
 
