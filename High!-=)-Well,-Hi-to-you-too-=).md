@@ -226,6 +226,9 @@ That everyone take the innovative academy class asap
 # **relationship**
 
 
+im ok though, cos i've got a plan =)
+
+https://www.youtube.com/watch?v=J43Z9XKj4DA&list=PL2tRL9oBE5_CUgKM96kaKTsFPNp_Z5PWx&index=7
 
 
 
