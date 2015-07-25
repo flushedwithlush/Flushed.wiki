@@ -4,7 +4,7 @@ Hey, way past due time, just go to -- https://github.com/flushedwithlush/Flushed
 
 I don't understand what this is, but maybe you could help me out a bit. To ppl of the past, it doesn't seem to make a difference, since you won't see them again, and even if you did, what difference would it make? This only seems helpful to new ppl of the future.
 
-I'm weeks backlogged. Well really, months. Well, to be honest, I'm over a year backlogged. I don't know wtf this is. All I know is that labels matters not, then clearly, I've lacked clarity =)
+I'm weeks backlogged. Well really, months. Well, to be honest, I'm over a year backlogged. Well, I feel 5-7 years past the date. I don't know wtf this is. All I know is that labels matters not, then clearly, I've lacked clarity =)
 
 # **Just tell me**
 
@@ -12,7 +12,8 @@ I'm weeks backlogged. Well really, months. Well, to be honest, I'm over a year b
 
 ### **If there was a single thing you want me to know about you, what would it be?**
 
-I would want you to know who I am, and what I'm about. What defines me as a person, just it defines anyone else, is their goals. For me, my highest mission is **to make a more beautiful tomorrow** -- and to bring the Celestial Kingdom to earth. There is nothing I would live for, or die for, more or less than that.
+I would want you to know who I am, and what I'm about. What defines me as a person, just it defines anyone else, is their goals. For me, my highest mission is **to make a more beautiful tomorrow** -- and to bring the Celestial Kingdom to earth. There is nothing I would live for, or ceasing to live for, more or less than that.
+
 
 
 **2 things i want most in life**
