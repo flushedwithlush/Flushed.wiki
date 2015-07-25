@@ -14,22 +14,55 @@ I'm weeks backlogged. Well really, months. Well, to be honest, I'm over a year b
 
 I would want you to know who I am, and what I'm about. What defines me as a person, just it defines anyone else, is their goals. For me, my highest mission is **to make a more beautiful tomorrow** -- and to bring the Celestial Kingdom to earth. There is nothing I would live for, or ceasing to live for, more or less than that.
 
+**What's one of the most beautiful things?**
 
+*
+the beautiful world you live in (here & now)
+
+
+
+Apple's video shows the array of amazing with your handheld computer.
+https://www.youtube.com/watch?v=PQBTd4xF6tU
 
 **2 things i want most in life**
 
 making things better
 
+
+
+*
+the more beautiful world you desire (bring the future closer)
+
+Video: Hands-free wearable tech enhances our talents
+http://vimeo.com/99915694
+
 **3 specific examples**
 
 elecric cars http://blog.geoffralston.com/the-electric-car
 
-Apple's video shows the array of amazing with your handheld computer.
-https://www.youtube.com/watch?v=PQBTd4xF6tU
 
 Send me more --
 
+Project: Idea Generation -- Envisioning The Ideal Bubble
 
+Goal: We want your detailed vision of what an ideal bubble would look like so that we can make curves towards a more beautiful bubble.
+
+* What would the ideal bubble, or Celestial Kingdom be to you?
+
+* What would an ideal 7 day week look like to you? You can put it on g spreadsheets.
+
+* What are you comfy with?
+
+* & what do you want to exist in the world that isn't here?
+
+Outline everything you would want with your life.
+
+Remember that many beginnings goes through many iteration & models before arriving at one that was effective.
+
+it's about the kind of world we want --
+https://snarfed.org/2014-04-22_thought-experiment
+
+the scale of our world
 http://geography.oii.ox.ac.uk/wp-content/uploads/2013/06/InternetPopulation2011_HexCartogram_v7-01.png
 
 
