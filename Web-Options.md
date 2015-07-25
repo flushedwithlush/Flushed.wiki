@@ -1,7 +1,5 @@
-* Up and running **easier** & faster than github pages, wordpress, squarespace, ghost, or any kind of specific-need web dev using ruby to django
-
-* Not linear like tumblr
-
+* Up and running **easier** & faster than github pages, wordpress, squarespace, ghost, or any kind of specific-need web dev using ruby to django  
+* Not linear like tumblr  
 * More **flexible** in **range of design** options and in **less limitations & restrictions** than blogspot, g+, fb, quora, twitter, medium, svbtle
 
 --
