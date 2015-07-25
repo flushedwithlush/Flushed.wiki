@@ -1,17 +1,14 @@
-# **Just tell me**
-
-*what things are unclear?
-
-Goal - **clarity** --
-
+Hey, way past due time, just go to -- https://github.com/flushedwithlush/Flushed/wiki -- (best on your laptop), and see if you could help me out a bit
 
 ### WTF!! this is? =) 
 
-= Resume + FB profile + dating profile + CV + Linkin Profile + Personal Dairy + Scribbles of a 3 yr old
+I don't understand what this is, but maybe you could help me out a bit. To ppl of the past, it doesn't seem to make a difference, since you won't see them again, and even if you did, what difference would it make? This only seems helpful to new ppl of the future.
 
-I'm weeks backlogged. Well, really I'm months backlogged. Well, to be honest, I'm over a year backlogged.
+I'm weeks backlogged. Well really, months. Well, to be honest, I'm over a year backlogged. I don't know wtf this is. All I know is that labels matters not, then clearly, I've been unclear =)
 
+# **Just tell me**
 
+_What things are unclear?_ My only goal with this site is **clarity** --
 
 **2 things i want most in life**
 
