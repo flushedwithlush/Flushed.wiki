@@ -1,6 +1,6 @@
 Hey, way past due time, just go to -- https://github.com/flushedwithlush/Flushed/wiki -- (best on your laptop), and see if you could help me out a bit
 
-### WTF!! this is? =) 
+## WTF!! this is? =) 
 
 I don't understand what this is, but maybe you could help me out a bit. To ppl of the past, it doesn't seem to make a difference, since you won't see them again, and even if you did, what difference would it make? This only seems helpful to new ppl of the future.
 
@@ -213,10 +213,9 @@ Us like AI
 The Value of A High Play Ethic
 
 
+# **Interests**
 
-
-
-**Languages I may learn (though have very little motivation)**
+### **Languages I may learn (though have very little motivation)**
 *Swedish
 *Swiss German
 *Austrian-German
