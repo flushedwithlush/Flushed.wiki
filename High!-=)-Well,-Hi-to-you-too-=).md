@@ -26,6 +26,19 @@ I would want you to know who I am, and what I'm about, what defines me as a pers
 I admire ppl that give a damn.
 
 
+
+*
+**who are you looking for?**
+
+
+What's the best way to explain this, i dont know, this is hard.
+
+outside of the bell curve on the leading edge of existence.
+
+i think shawn explains it quite well -- 
+https://www.youtube.com/watch?v=fLJsdqxnZb0
+
+
 *
 the beautiful world you live in (here & now)
 
@@ -137,9 +150,13 @@ create media that’s actually good
 
 Where in the Web, or the world, can you see, read, or hear something, and say: 'Gosh, that was unbelievably sweet ..in a happy way. Makes me wonder what happened to the rest of the world.'
 
+
+
 **How Do I Know When See Something That Is Sweet?**
 
 Sweet is that quality of kindness, that kind of kindness that someone does for you, both when they know you, but more so, when they do not. Sweet is kinda fuzzy, if you already know what we mean.
+
+WTF is sweet?
 
 
 ### ## ### ## # **What do you enjoy?**
