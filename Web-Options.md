@@ -3,6 +3,7 @@
 * More **flexible** in **range of design** options and in **less limitations & restrictions** than blogspot, g+, fb, quora, twitter, medium, svbtle
 
 
+
 You pick based on the **ratio of ease to features** (ease : features) that you need.
 
 
